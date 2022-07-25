@@ -1,5 +1,3 @@
-
-        The Murder of Jones Gambit
 ![](https://media.discordapp.net/attachments/411637334577119252/1000962590597468202/unknown.png)
 
 * -Intended game systems: PC (Windows, Mac, Linux,) (Web-Based Game).

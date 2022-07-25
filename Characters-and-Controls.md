@@ -6,6 +6,7 @@
 
 **Citizens:**
 * The Citizen NPCs are all citizens of Alley City, and most of them know everything that goes around in Alley City.
+
 **Jones Gambit:**
 * Jones Gambit is the subject of the “murder” at the start of the game.
 * Gambit is a mafia leader that wants to change his ways and leave his old life behind. He does this by faking his own death and planning to flee Alley City.

@@ -1,1 +1,1 @@
-Welcome to the finalproject wiki!
+Welcome to the Murder of Jones Gambit wiki!

@@ -3,7 +3,7 @@
 1. Another way to make money off the game is by selling it for a small price.
 1. A lot of game studios sell + (plus) versions of their free games for money, usually the game comes with a bonus to encourage the player to buy it.
 *  Our plus version of the game could include a new set of levels or a little backstory on some characters, as well as some nice bonus digital rewards such as a wallpaper of the game characters in Alley City.
-1. Another way to make money is by making merchandise with the characters on it.
+Another way to make money is by making merchandise with the characters on it.
 * 1. There is a bunch of merchandise that can be used to not only to make profit, but also market our game, such as:
 * * Plushies
 * * Shirts, Jackets and Hoodies

@@ -11,5 +11,5 @@ Another way to make money is by making merchandise with the characters on it.
 * * Posters
 * * Tamagotchis
 * * Baseball Caps
-1. Once popular enough, our video game characters could be put on anything and people will buy it.
-1. Video game merchandise is also very profitable as not only do we get money from the person buying it, but we also get them to market our game. If someone sees a person wearing or using our merchandise they might ask what game it is from. Once that person starts playing our game too, they will be more prone to buy our merchandise as well. 
+7. Once popular enough, our video game characters could be put on anything and people will buy it.
+8. Video game merchandise is also very profitable as not only do we get money from the person buying it, but we also get them to market our game. If someone sees a person wearing or using our merchandise they might ask what game it is from. Once that person starts playing our game too, they will be more prone to buy our merchandise as well. 

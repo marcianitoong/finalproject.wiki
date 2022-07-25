@@ -1,5 +1,6 @@
  **Bonus Material:**
 * Although there won’t be unlockable content on the release of the game, the bartender counts as an easter egg of sorts. He will reveal new lines after you interact with him a number of times.
+
  **DLC:**
 * Downloadable content could be easily added to this game.
 * Downloadable content would include a new story following new characters, and new levels.
